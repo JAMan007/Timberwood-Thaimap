@@ -82,7 +82,7 @@ const PROVINCE_CONFIG = {
 
   // --- ภาคใต้ฝั่งอ่าวไทย & ตอนบน ---
   "TH76": { name: "เพชรบุรี", region: "south_gulf", material: "", tech: "" },
-  "TH77": { name: "ประจวบคีรีขันธ์", region: "south_gulf", dx: 5, material: "", tech: "" },
+  "TH77": { name: "ประจวบคีรีขันธ์", region: "south_gulf", dx: 5, material: "m.me/1660260560499578", tech: "m.me/1660260560499578" },
   "TH86": { name: "ชุมพร", region: "south_gulf", material: "", tech: "" },
   "TH85": { name: "ระนอง", region: "south_gulf", material: "", tech: "" },
   "TH84": { name: "สุราษฎร์ธานี", region: "south_gulf", material: "", tech: "" },
